@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AIDA | Business Overview</title>
+<style>
+:root{--bg:#f3f5f7;--paper:#fff;--ink:#182532;--muted:#5b6875;--line:#d8e0e7;--blue:#126b91;--blue2:#e5f1f7;--green:#2c7655;--greenbg:#e8f3ed;--amber:#98620b;--amberbg:#fbf2df;--navy:#183a54}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+.wrap{max-width:1120px;margin:auto;padding:38px 20px 68px;display:grid;gap:42px}
+header{background:linear-gradient(125deg,#123b57,#176b8d);color:#fff;border-radius:16px;padding:clamp(25px,5vw,52px);display:grid;gap:18px;position:relative;overflow:hidden}
+header:after{content:"AIDA";position:absolute;right:25px;bottom:-45px;font-size:clamp(90px,18vw,210px);font-weight:800;letter-spacing:-.09em;color:#ffffff0d}
+.eyebrow{text-transform:uppercase;letter-spacing:.12em;font-size:11px;font-weight:700;color:var(--muted)}
+header .eyebrow{color:#c4e3f0}h1,h2,h3,p{margin:0}h1{font-size:clamp(36px,5vw,58px);line-height:1.05;letter-spacing:-.04em;max-width:780px}header .lead{font-size:18px;max-width:760px;color:#e4f1f6}
+.header-tag{display:inline-flex;align-items:center;gap:8px;border:1px solid #ffffff55;border-radius:30px;padding:6px 12px;font-size:12px;width:max-content}
+h2{font-size:27px;line-height:1.2;letter-spacing:-.025em;color:var(--navy)}h3{font-size:18px;line-height:1.25}
+.lead{color:var(--muted);max-width:850px}.section{display:grid;gap:15px}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:18px;display:grid;gap:9px;align-content:start}
+.card p{font-size:14px;color:var(--muted)}.num{font-size:12px;font-weight:800;color:var(--blue);letter-spacing:.08em}
+.callout{background:var(--blue2);border:1px solid #c8e0eb;border-radius:12px;padding:18px 20px;color:#24475b}
+.callout strong{color:#123b57}
+.flow{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.step{background:#fff;border:1px solid var(--line);border-radius:10px;padding:15px;display:grid;gap:7px;position:relative}
+.step:not(:last-child):after{content:"›";position:absolute;right:-9px;top:34%;font-size:25px;color:var(--blue);z-index:2}
+.step .n{font-size:11px;color:var(--blue);font-weight:800;letter-spacing:.08em}.step p{font-size:13px;color:var(--muted)}
+.benefits{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+.benefit{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px;display:flex;gap:13px;align-items:flex-start}
+.icon{width:34px;height:34px;flex:0 0 34px;border-radius:9px;background:var(--blue2);display:grid;place-items:center;color:var(--blue);font-weight:800}
+.benefit p{font-size:14px;color:var(--muted);margin-top:5px}
+.table-wrap{overflow:auto;background:#fff;border:1px solid var(--line);border-radius:12px}
+table{width:100%;border-collapse:collapse;min-width:650px}th,td{text-align:left;padding:13px 15px;border-bottom:1px solid var(--line);vertical-align:top}th{font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);background:#f8fafb}td{font-size:14px}tr:last-child td{border-bottom:0}
+.status{display:inline-block;border-radius:30px;padding:3px 9px;font-size:11px;font-weight:700;white-space:nowrap}.existing{background:var(--greenbg);color:var(--green)}.planned{background:var(--amberbg);color:var(--amber)}
+.roadmap{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.phase{border:1px solid var(--line);background:#fff;border-radius:12px;padding:17px;display:grid;gap:9px}.phase p,.phase li{font-size:13px;color:var(--muted)}.phase ul{margin:0;padding-left:18px;display:grid;gap:5px}
+footer{border-top:1px solid var(--line);padding-top:17px;color:var(--muted);font-size:12px;display:grid;gap:5px}
+@media(max-width:850px){.cards{grid-template-columns:repeat(2,1fr)}.flow{grid-template-columns:repeat(3,1fr)}.roadmap{grid-template-columns:1fr}}
+@media(max-width:560px){.cards,.benefits,.flow{grid-template-columns:1fr}.step:after{display:none}.wrap{padding:18px 13px 40px;gap:32px}h2{font-size:23px}}
+@media print{body{background:#fff}.wrap{padding:0;gap:25px}header{print-color-adjust:exact;-webkit-print-color-adjust:exact}.card,.step,.benefit,.phase{break-inside:avoid}}
+</style>
+</head>
+<body>
+<main class="wrap">
+<header>
+ <div class="eyebrow">Business overview · Agosense operations</div>
+ <span class="header-tag">A smarter way to understand defect exchanges</span>
+ <h1>Meet AIDA</h1>
+ <p class="lead"><strong>Agosense Intelligent Defect Assistant</strong> helps teams get clearer answers about defect exchanges, find relevant operational information and investigate exchange issues through a conversational interface.</p>
+</header>
+
+<section class="section">
+ <div class="eyebrow">01 · The opportunity</div>
+ <h2>Less time searching. More time resolving.</h2>
+ <p class="lead">Defect exchanges involve multiple systems, process configurations, field mappings and exchange history. Finding the right information can require users to navigate different places and understand technical details.</p>
+ <div class="callout"><strong>AIDA brings key exchange information into one conversational experience.</strong> Users can ask questions in natural language and receive responses based on information retrieved from the connected systems.</div>
+</section>
+
+<section class="section">
+ <div class="eyebrow">02 · What AIDA helps teams do</div>
+ <h2>One assistant. Multiple operational capabilities.</h2>
+ <div class="cards">
+  <article class="card"><span class="num">01 · EXCHANGE VISIBILITY</span><h3>Understand exchange status</h3><p>Review exchange activity, identify failures and explore the history of selected defects.</p></article>
+  <article class="card"><span class="num">02 · CONFIGURATION</span><h3>Find process information</h3><p>Retrieve relevant process configuration without manually searching through configuration records.</p></article>
+  <article class="card"><span class="num">03 · MAPPING SUPPORT</span><h3>Check field mappings</h3><p>Look up how fields and values are mapped between connected ALM systems.</p></article>
+  <article class="card"><span class="num">04 · OPERATIONS</span><h3>Support exchange actions</h3><p>Access supported operational functions, including manual synchronization where available.</p></article>
+ </div>
+</section>
+
+<section class="section">
+ <div class="eyebrow">03 · How it works</div>
+ <h2>Ask. Retrieve. Understand.</h2>
+ <p class="lead">AIDA interprets the user's request, identifies the relevant information or operation, retrieves results from connected systems and presents a conversational response.</p>
+ <div class="flow">
+  <article class="step"><span class="n">STEP 01</span><h3>Ask a question</h3><p>The user asks about an exchange, defect, process, mapping or supported action.</p></article>
+  <article class="step"><span class="n">STEP 02</span><h3>Understand intent</h3><p>AIDA interprets the request and determines what information or tool is needed.</p></article>
+  <article class="step"><span class="n">STEP 03</span><h3>Retrieve information</h3><p>AIDA accesses the relevant application services and connected data sources.</p></article>
+  <article class="step"><span class="n">STEP 04</span><h3>Prepare an answer</h3><p>Retrieved information is organized into a response relevant to the question.</p></article>
+  <article class="step"><span class="n">STEP 05</span><h3>Take the next step</h3><p>The user reviews the result and decides what action is needed.</p></article>
+ </div>
+</section>
+
+<section class="section">
+ <div class="eyebrow">04 · Business value</div>
+ <h2>What this means for users and teams</h2>
+ <div class="benefits">
+  <article class="benefit"><div class="icon">01</div><div><h3>Faster access to information</h3><p>Find exchange history, configuration and mapping details through a single conversational entry point.</p></div></article>
+  <article class="benefit"><div class="icon">02</div><div><h3>Improved operational visibility</h3><p>Understand failure patterns and exchange activity with less manual navigation across systems.</p></div></article>
+  <article class="benefit"><div class="icon">03</div><div><h3>More informed troubleshooting</h3><p>Bring relevant history, process settings and mapping information together to support investigation.</p></div></article>
+  <article class="benefit"><div class="icon">04</div><div><h3>Consistent access to knowledge</h3><p>Make operational information easier to discover and use across the teams working with defect exchanges.</p></div></article>
+ </div>
+</section>
+
+<section class="section">
+ <div class="eyebrow">05 · Current capabilities</div>
+ <h2>Available today</h2>
+ <div class="table-wrap"><table>
+ <thead><tr><th>Capability</th><th>Business use</th><th>Availability</th></tr></thead>
+ <tbody>
+ <tr><td>Exchange health and failures</td><td>Review failure summaries and common failure reasons.</td><td><span class="status existing">Existing</span></td></tr>
+ <tr><td>Defect exchange history</td><td>Trace exchange status, direction and failure details for selected defects.</td><td><span class="status existing">Existing</span></td></tr>
+ <tr><td>Process configuration lookup</td><td>Find configuration values relevant to a project and process.</td><td><span class="status existing">Existing</span></td></tr>
+ <tr><td>Field and value mapping lookup</td><td>Understand configured mappings between source and destination systems.</td><td><span class="status existing">Existing</span></td></tr>
+ <tr><td>Manual synchronization</td><td>Trigger a supported manual sync operation.</td><td><span class="status existing">Existing</span></td></tr>
+ </tbody></table></div>
+</section>
+
+<section class="section">
+ <div class="eyebrow">06 · What's next</div>
+ <h2>Moving towards guided root-cause analysis</h2>
+ <p class="lead">The next planned enhancement is to extend AIDA with Root Cause Analysis (RCA), helping users move beyond viewing failure information towards understanding why an exchange failed and what should happen next.</p>
+ <div class="roadmap">
+  <article class="phase"><span class="status existing">Foundation prepared</span><h3>RCA configuration</h3><p>Configuration records have been loaded to identify the source and destination ALM projects and their Agosense config-set names for each exchange process instance.</p></article>
+  <article class="phase"><span class="status planned">In progress next</span><h3>Gather diagnostic evidence</h3><p>Connect to the Agosense Jira issue API and retrieve relevant defect information alongside existing exchange history, mappings and process configuration.</p></article>
+  <article class="phase"><span class="status planned">Planned</span><h3>Explain likely causes</h3><p>Correlate evidence, explain the likely root cause, show confidence and recommend whether the AIDA user or EIT team should take action.</p></article>
+ </div>
+ <div class="callout"><strong>Important:</strong> RCA is a planned extension, not an existing production capability. The initial approach is to provide evidence-based recommendations, not automatically change Jira issues or Agosense configuration.</div>
+</section>
+
+<section class="section">
+ <div class="eyebrow">07 · AIDA in one sentence</div>
+ <h2>Making defect-exchange operations easier to understand</h2>
+ <p class="lead">AIDA gives users a conversational way to access exchange information, inspect the configuration behind integrations and support day-to-day troubleshooting, with guided root-cause analysis planned as the next enhancement.</p>
+</section>
+
+<footer>
+ <b>AIDA · Agosense Intelligent Defect Assistant</b>
+ <div>Business overview based on the current AIDA capabilities and the planned RCA direction discussed for the project.</div>
+ <div>Note: Capability availability should be confirmed against the deployed environment before external distribution.</div>
+</footer>
+</main>
+</body></html>
